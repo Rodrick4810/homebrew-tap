@@ -1,6 +1,6 @@
 cask "codemaster" do
-  version "1.8.13"
-  sha256 "6b6f3b835eff554a7f1768682026e8ee8faf888bb25a2947ba44d08a3c0fa6d2"
+  version "1.8.15"
+  sha256 "edddafdaed3a6fada0a99e7ffe1fd1adeeb3ef5fa239a63ce820978dd8f4efd9"
 
   url "https://github.com/Rodrick4810/codemaster-releases/releases/download/v#{version}/Codemaster-#{version}.dmg"
   name "Codemaster"
